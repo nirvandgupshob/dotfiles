@@ -1,0 +1,1 @@
+/Users/bp/.config/omf/themes/mybp/fish_prompt.fish
